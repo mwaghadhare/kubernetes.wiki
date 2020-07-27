@@ -1,10 +1,9 @@
 In this post we will cover basics & working of Helm Charts.
 
 Before starting with 
-## what is Helm ?.
- Will go back in the time when we were not having Package Manager like(apt & yum ) to install apache,nginx etc.During those days people use to download binaries compile and install. So for example to install apache every organization had their own methods ,steps to install packages.So there was no standard method to install packages .
 
-Well then Package Managers like (YUM & APT) were introduced & which had a standard method ,steps to install packages. That’s how it made the life easy.
+## what is Helm ?
+Most of you aware of Package Managers like (YUM & APT) & which had a standard method ,steps to install packages. That’s how it made the life easy in similar way in kubernetes we can use helm.
 
 So in todays world most of the companies are running their container workload on Kubernetes . 
 
@@ -12,7 +11,7 @@ In Kubernetes world to run a simple apache container every organization have the
 
 Now HELM comes with the solution for all the above problems.
 
-What is HELM ???. In simple language Helm is a package Manager for Kubernetes. Package managers (like yum and APT) are a big reason many of the popular Linux distributions are as successful as they are. They provide a standard, opinionated way to install, configure, upgrade, and run an application in a matter of minutes. And the packages themselves are open source, and anyone can contribute to them.
+In simple language Helm is a package Manager for Kubernetes. Package managers (like yum and APT) are a big reason many of the popular Linux distributions are as successful as they are. They provide a standard, opinionated way to install, configure, upgrade, and run an application in a matter of minutes. And the packages themselves are open source, and anyone can contribute to them.
 This is exactly what Helm does for Kubernetes.
 
 Helm is made of two components: A server called Tiller, which runs inside your Kubernetes cluster and a client called helm that runs on your local machine. A package is called a chart to keep with the maritime theme.
